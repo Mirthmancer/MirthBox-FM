@@ -1,0 +1,8 @@
+{
+  "displayname": "MirthMancer",
+  "author": "Mirthmancer",
+  "what": "Latch pad chords, play techno organ accents, edit two patterns and save performances for improvised poetry. Six visualizers respond to the music and optional vocal cues.",
+  "kinds": ["synth"],
+  "image": "docs/sigil.png",
+  "color": "#9570d9"
+}

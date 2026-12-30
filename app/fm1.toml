@@ -1,0 +1,17 @@
+name = "MirthMancer"
+title = "MirthMancer"
+id_prefix = "FM-1_764"
+usb_manufacturer = "Mirthmancer"
+usb_product = "MirthMancer FM-1"
+author = "Mirthmancer"
+licence = "GPL-3.0-only"
+repo = "https://github.com/Mirthmancer/MirthBox-FM"
+tagline = "A playable FM-1 accompaniment for improvised poetry."
+description = "Sustain a pad, play organ accents and animate the Mirthmancer sigil."
+tags = ["synth"]
+install = "https://github.com/Mirthmancer/MirthBox-FM#device-package"
+screenshot = "docs/sigil.png"
+ble = false
+wifi = false
+companion = true
+gen = ["../tools/art.py {gen}/art.h"]

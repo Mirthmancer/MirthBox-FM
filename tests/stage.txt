@@ -1,0 +1,49 @@
+wait 900
+shot sigil.png
+key 0 down
+wait 500
+expect pad 1
+expect root 36
+key 0 up
+key 1 down
+wait 100
+expect organs 1
+shot chord.png
+tap OCT+
+wait 90
+expect mode 1
+key 1 up
+wait 200
+expect pad 1
+expect peak_db_min -35
+tap FX
+wait 140
+expect phase 1
+tap FX
+wait 100
+expect phase 0
+tap LFO
+wait 200
+expect phase 3
+tap SEL
+wait 1900
+expect pad 0
+expect phase 0
+turn PRESET 1
+wait 1600
+shot invocation.png
+turn PRESET 1
+wait 1400
+shot eye.png
+turn PRESET 1
+wait 1400
+shot vortex.png
+turn PRESET 1
+wait 1450
+shot flowers.png
+turn PRESET 1
+wait 1500
+shot stars.png
+tap SEQ
+wait 100
+shot grid.png

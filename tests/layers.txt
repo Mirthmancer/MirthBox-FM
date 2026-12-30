@@ -1,0 +1,59 @@
+wait 850
+tap REC
+tap ARP
+midi BD 3D 40
+wait 190
+midi BD 3D 00
+wait 200
+midi BD 3D 00
+wait 200
+midi BD 3D 00
+wait 200
+midi BD 3D 00
+wait 160
+expect organs 2
+key 0 down
+wait 100
+key 0 up
+tap REC
+wait 190
+expect count 3
+tap EDIT
+tap OCT+
+wait 80
+expect page 2
+turn K1 -5
+wait 100
+tap ENV
+wait 100
+tap HOME
+tap PLAY
+wait 1400
+expect pads 2
+expect organs 2
+tap PLAY
+wait 100
+tap EDIT
+tap ENV
+wait 80
+tap HOME
+tap PLAY
+wait 1400
+expect organs 4
+tap PLAY
+wait 100
+tap EDIT
+tap EDIT
+tap OCT-
+wait 80
+tap REC
+wait 160
+key 2 down
+wait 120
+key 2 up
+wait 3900
+expect recording 0
+expect count 3
+tap FX
+wait 200
+expect count 3

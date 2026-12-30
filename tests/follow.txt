@@ -1,0 +1,35 @@
+wait 750
+tap PLAY
+tap ARP
+midi BD 3D 51
+wait 100
+expect armed 1
+expect connected 1
+expect voice 81
+wait 500
+expect armed 0
+expect connected 0
+expect organs 0
+tap LFO
+midi BD 3D 50
+wait 100
+expect connected 1
+expect armed 0
+expect voice 80
+tap LFO
+tap ARP
+midi BD 3D 40
+wait 200
+midi BD 3D 00
+wait 190
+midi BD 3D 00
+wait 190
+midi BD 3D 00
+wait 100
+expect organs 1
+tap PLAY
+wait 190000
+expect playing 0
+tap PLAY
+wait 180100
+expect time 180

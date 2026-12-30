@@ -1,0 +1,54 @@
+wait 600
+tap SEQ
+key 0 down
+wait 100
+key 0 up
+turn ALGO 1
+wait 100
+key 0 down
+wait 100
+key 0 up
+expect first 90
+expect lane 1
+tap PLAY
+wait 6320
+expect steps 40
+expect pads 6
+expect organs 9
+tap PLAY
+tap SAVE
+wait 500
+expect rev 1
+expect dirty 0
+tap FX
+wait 100
+expect dirty 1
+tap GLO
+tap ARP
+wait 100
+tap ARP
+wait 200
+expect rev 1
+expect page 0
+expect dirty 0
+tap REC
+wait 200
+key 2 down
+wait 200
+key 2 up
+tap REC
+wait 150
+expect count 1
+tap SAVE
+tap SAVE
+wait 300
+expect rev 2
+expect dirty 0
+reboot
+wait 800
+tap GLO
+tap ARP
+wait 200
+expect count 1
+expect rev 2
+expect first 90
